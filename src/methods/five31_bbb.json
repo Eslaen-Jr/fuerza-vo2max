@@ -1,0 +1,20 @@
+{
+ "id":"five31_bbb","variant":"adapted","name":"5/3/1 con BBB cruzado y reducido","cycleWeeks":4,
+ "testWeek":{"enabled":true,"everyCycles":3},
+ "rules":["fixed_increment","fixed_drop","bbb_step","double_progression","tm_from_test"],
+ "bbb":{"pctByCycle":[0.50,0.55,0.60]},
+ "weeks":[
+  {"w":1,"label":"5s","main":{"all":["1x5@0.65","1x5@0.75","1x5+@0.85"]}},
+  {"w":2,"label":"3s","main":{"all":["1x3@0.70","1x3@0.80","1x3+@0.90"]}},
+  {"w":3,"label":"5/3/1","main":{"all":["1x5@0.75","1x3@0.85","1x1+@0.95"]}},
+  {"w":4,"label":"Descarga","main":{"all":["1x5@0.40","1x5@0.50","1x5@0.60"]},"noSupp":true}
+ ],
+ "days":[
+  {"day":"mon","slots":["main:squat","supp:rdl:deadlift:3x8","acc:hack_squat:3x10@rir2","acc:calf:3x12","acc:dragon_flag:3x8"]},
+  {"day":"tue","slots":["main:bench","supp:press:press:5x10","acc:row_bb:4x8@rir2","acc:pullup_w:3x8","acc:tri_pushdown:3x12","acc:curl_bb:3x10","cardio:zone2"]},
+  {"day":"wed","slots":["cardio:vo2_4x4"]},
+  {"day":"thu","slots":["main:deadlift","supp:squat:squat:3x8","acc:hip_thrust:3x10","acc:leg_curl:3x12@rir2","acc:cable_crunch:3x15"]},
+  {"day":"fri","slots":["main:press","supp:bench:bench:5x10","acc:row_tbar:4x8@rir2","acc:face_pull:3x15","acc:curl_hammer:3x10","acc:tri_overhead:3x12","cardio:zone2"]},
+  {"day":"sat","slots":["cardio:vo2_4x4"]}
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id":"dup_peak","variant":"adapted","name":"DUP con pico","cycleWeeks":5,
+ "testWeek":{"enabled":true,"everyCycles":1},
+ "rules":["tm_from_test","dup_block","factor_calibration","double_progression"],
+ "tiers":{"rdl_fixed":["3x8@0.763"],"fsq_fixed":["3x6@0.90"]},
+ "weeks":[
+  {"w":1,"label":"Acumulación","main":{"squat":["4x5@0.87"],"bench":["4x5@0.87"],"deadlift":["4x4@0.87"],"press":["4x5@0.83"]},
+   "tiers":{"press_vol":["5x5@0.78"],"incline_vol":["4x8@0.835"]}},
+  {"w":2,"label":"Acumulación","main":{"squat":["4x5@0.91"],"bench":["4x5@0.91"],"deadlift":["4x4@0.92"],"press":["4x5@0.88"]},
+   "tiers":{"press_vol":["5x5@0.80"],"incline_vol":["4x8@0.859"]}},
+  {"w":3,"label":"Intensificación","main":{"squat":["3x3@1.00"],"bench":["3x3@1.00"],"deadlift":["3x2@1.00"],"press":["3x3@0.97"]},
+   "tiers":{"press_vol":["4x5@0.83"],"incline_vol":["3x6@0.929"]}},
+  {"w":4,"label":"Pico","main":{"all":["1x1@1.06","3x3@0.97"]},
+   "tiers":{"press_vol":["3x5@0.61"],"incline_vol":["3x8@0.671"]}},
+  {"w":5,"label":"Descarga","main":{"squat":["3x5@0.67"],"bench":["3x5@0.67"],"deadlift":["3x4@0.67"],"press":["3x5@0.64"]},
+   "tiers":{"press_vol":["3x5@0.61"],"incline_vol":["3x8@0.671"]}}
+ ],
+ "days":[
+  {"day":"mon","slots":["main:squat","tier:rdl:rdl_fixed","acc:hack_squat:3x8@rir2","acc:calf:3x10","acc:dragon_flag:3x8"]},
+  {"day":"tue","slots":["main:bench","tier:press:press_vol","acc:row_bb:4x6@rir2","acc:pullup_w:3x6","acc:curl_bb:3x10@rir2","acc:tri_pushdown:3x12@rir2","cardio:zone2"]},
+  {"day":"wed","slots":["cardio:vo2_4x4"]},
+  {"day":"thu","slots":["main:deadlift","tier:front_squat:fsq_fixed","acc:hip_thrust:3x10","acc:leg_curl:3x10","acc:cable_crunch:3x15"]},
+  {"day":"fri","slots":["main:press","acc:row_tbar:4x8@rir2","tier:incline:incline_vol","acc:face_pull:3x15","acc:curl_hammer:3x10@rir2","acc:tri_overhead:3x12@rir2","cardio:zone2"]},
+  {"day":"sat","slots":["cardio:vo2_4x4"]}
+ ]
+}

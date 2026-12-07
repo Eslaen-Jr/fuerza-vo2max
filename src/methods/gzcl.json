@@ -1,0 +1,20 @@
+{
+ "id":"gzcl","variant":"adapted","name":"GZCL adaptado","cycleWeeks":5,
+ "testWeek":{"enabled":true,"everyCycles":3},
+ "rules":["tm_from_amrap","gzcl_drop","gzcl_factor","factor_calibration","double_progression","tm_from_test"],
+ "weeks":[
+  {"w":1,"label":"Volumen T1","main":{"all":["4x3@0.94","1x3+@0.94"]},"tiers":{"t2":["4x8@0.80"]}},
+  {"w":2,"label":"Intensidad","main":{"all":["4x2@1.00","1x2+@1.00"]},"tiers":{"t2":["4x6@0.85"]}},
+  {"w":3,"label":"Intensidad alta","main":{"all":["3x2@1.03","1x2+@1.03"]},"tiers":{"t2":["4x5@0.89"]}},
+  {"w":4,"label":"Pico","main":{"all":["1x1@1.06","2x3@0.97"]},"tiers":{"t2":["3x5@0.78"]}},
+  {"w":5,"label":"Descarga","main":{"all":["3x3@0.67"]},"tiers":{"t2":["2x6@0.62"]}}
+ ],
+ "days":[
+  {"day":"mon","slots":["main:squat","tier:rdl:t2","acc:hack_squat:3x10-12@rir2","acc:calf:3x12-15","acc:dragon_flag:3x8-12"]},
+  {"day":"tue","slots":["main:bench","tier:press:t2","acc:row_bb:4x8-10@rir2","acc:pullup_w:3x6-10","acc:curl_bb:3x10-12","acc:tri_pushdown:3x12-15","cardio:zone2"]},
+  {"day":"wed","slots":["cardio:vo2_4x4"]},
+  {"day":"thu","slots":["main:deadlift","tier:front_squat:t2","acc:hip_thrust:3x10-12","acc:leg_curl:3x12-15@rir2","acc:cable_crunch:3x12-15"]},
+  {"day":"fri","slots":["main:press","tier:incline:t2","acc:row_tbar:4x8-10@rir2","acc:face_pull:3x15-20","acc:curl_hammer:3x10-12","acc:tri_overhead:3x12-15","cardio:zone2"]},
+  {"day":"sat","slots":["cardio:vo2_4x4"]}
+ ]
+}

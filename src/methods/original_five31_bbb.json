@@ -1,0 +1,20 @@
+{
+ "id":"original_five31_bbb","variant":"original","adaptedTo":"five31_bbb",
+ "name":"5/3/1 Boring But Big (original de Wendler)","cycleWeeks":4,
+ "testWeek":{"enabled":true,"everyCycles":3},
+ "rules":["tm_fixed_step","tm_reset_90","bbb_fixed_pct","double_progression"],
+ "bbb":{"pct":0.50,"allowedRange":[0.30,0.60],"sets":"5x10","bbbPairing":"same","deload":"3x10"},
+ "weeks":[
+  {"w":1,"label":"5s","main":{"all":["1x5@0.65","1x5@0.75","1x5+@0.85"]}},
+  {"w":2,"label":"3s","main":{"all":["1x3@0.70","1x3@0.80","1x3+@0.90"]}},
+  {"w":3,"label":"5/3/1","main":{"all":["1x5@0.75","1x3@0.85","1x1+@0.95"]}},
+  {"w":4,"label":"Descarga","main":{"all":["1x5@0.40","1x5@0.50","1x5@0.60"]}}
+ ],
+ "days":[
+  {"day":"mon","slots":["main:squat","supp:squat:squat:5x10","acc:cable_crunch:5x10"]},
+  {"day":"tue","slots":["main:bench","supp:bench:bench:5x10","acc:lat_pulldown:5x10"]},
+  {"day":"thu","slots":["main:deadlift","supp:deadlift:deadlift:5x10","acc:cable_crunch:5x10"]},
+  {"day":"fri","slots":["main:press","supp:press:press:5x10","acc:lat_pulldown:5x10"]}
+ ],
+ "diffs":["bbb_lower_5x10_vs_3x8","bbb_pct_fixed_vs_ramp","no_cardio","no_extra_accessories","reset_after_miss_same_rule","deload_has_bbb"]
+}

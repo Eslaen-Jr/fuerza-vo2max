@@ -1,0 +1,55 @@
+[
+ {"id":"squat","name":"Sentadilla trasera","role":"P","ref":"squat","factor":1,"free":false,"altIds":[]},
+ {"id":"bench","name":"Press banca","role":"P","ref":"bench","factor":1,"free":false,"altIds":[]},
+ {"id":"deadlift","name":"Peso muerto","role":"P","ref":"deadlift","factor":1,"free":false,"altIds":[]},
+ {"id":"press","name":"Press militar","role":"P","ref":"press","factor":1,"free":false,"altIds":[]},
+
+ {"id":"rdl","name":"Peso muerto rumano","role":"V","ref":"deadlift","factor":0.80,"free":false,"altIds":["deficit_deadlift","front_squat"],"fatigueNote":"Carga lumbar alta: evita combinarlo con otro bisagra pesado el mismo día."},
+ {"id":"front_squat","name":"Sentadilla frontal","role":"V","ref":"squat","factor":0.80,"free":false,"altIds":["rdl","deficit_deadlift"]},
+ {"id":"incline","name":"Press inclinado","role":"V","ref":"bench","factor":0.85,"free":false,"altIds":["close_grip_bench","incline_bench"]},
+ {"id":"deficit_deadlift","name":"Peso muerto con déficit","role":"V","ref":"deadlift","factor":0.85,"free":false,"altIds":["rdl","front_squat"],"fatigueNote":"Fatiga lumbar alta: empieza conservador."},
+ {"id":"close_grip_bench","name":"Press banca agarre cerrado","role":"V","ref":"bench","factor":0.90,"free":false,"altIds":["incline","incline_bench"]},
+ {"id":"incline_bench","name":"Press inclinado con barra","role":"V","ref":"bench","factor":0.85,"free":false,"altIds":["incline","close_grip_bench"]},
+ {"id":"shoulder_press","name":"Press de hombros","role":"V","ref":"press","factor":1.00,"free":false,"altIds":["push_press","incline"]},
+ {"id":"push_press","name":"Push press","role":"V","ref":"press","factor":1.15,"free":false,"altIds":["shoulder_press","incline"]},
+
+ {"id":"hack_squat","name":"Hack squat","role":"C","free":true,"defaults":{"sets":3,"reps":[8,12],"rir":2},"altIds":["leg_ext","leg_extension","hip_thrust"]},
+ {"id":"leg_ext","name":"Extensión de cuádriceps","role":"C","free":true,"defaults":{"sets":3,"reps":[12,15],"rir":1},"altIds":["hack_squat","leg_curl"]},
+ {"id":"leg_extension","name":"Extensión de cuádriceps (máquina)","role":"C","free":true,"defaults":{"sets":3,"reps":[12,15],"rir":1},"altIds":["leg_ext","hack_squat"]},
+ {"id":"hip_thrust","name":"Hip thrust","role":"C","free":true,"defaults":{"sets":3,"reps":[8,12],"rir":2},"altIds":["leg_curl","hack_squat"]},
+ {"id":"leg_curl","name":"Curl femoral","role":"C","free":true,"defaults":{"sets":3,"reps":[10,12],"rir":2},"altIds":["hip_thrust","leg_ext"]},
+
+ {"id":"calf","name":"Gemelo de pie","role":"G","free":true,"defaults":{"sets":3,"reps":[10,15]},"altIds":["calf_seated","calf_press"]},
+ {"id":"calf_seated","name":"Gemelo sentado","role":"G","free":true,"defaults":{"sets":3,"reps":[12,15]},"altIds":["calf","calf_press"]},
+ {"id":"calf_press","name":"Gemelo en prensa","role":"G","free":true,"defaults":{"sets":3,"reps":[10,15]},"altIds":["calf","calf_seated"]},
+
+ {"id":"dragon_flag","name":"Dragon flag","role":"K","free":true,"defaults":{"sets":3,"reps":[8,12]},"altIds":["cable_crunch","hanging_leg_raise"]},
+ {"id":"cable_crunch","name":"Cable crunch","role":"K","free":true,"defaults":{"sets":3,"reps":[12,15]},"altIds":["dragon_flag","hanging_leg_raise"]},
+ {"id":"hanging_leg_raise","name":"Elevación de piernas colgado","role":"K","free":true,"defaults":{"sets":3,"reps":[8,15]},"altIds":["dragon_flag","cable_crunch"]},
+
+ {"id":"row_bb","name":"Remo con barra","role":"TH","free":true,"defaults":{"sets":4,"reps":[6,10],"rir":2},"altIds":["row_tbar","incline_row","one_arm_row"],"fatigueNote":"Exige zona lumbar: si el día tiene peso muerto, considera el remo inclinado."},
+ {"id":"row_tbar","name":"Remo en punta o T-bar","role":"TH","free":true,"defaults":{"sets":4,"reps":[8,10],"rir":2},"altIds":["row_bb","incline_row","one_arm_row"]},
+ {"id":"incline_row","name":"Remo inclinado","role":"TH","free":true,"defaults":{"sets":4,"reps":[8,12],"rir":2},"altIds":["one_arm_row","row_tbar"]},
+ {"id":"one_arm_row","name":"Remo a una mano","role":"TH","free":true,"defaults":{"sets":3,"reps":[8,12],"rir":2},"altIds":["incline_row","row_bb"]},
+
+ {"id":"pullup_w","name":"Dominadas lastradas","role":"TV","free":true,"defaults":{"sets":3,"reps":[6,10]},"altIds":["lat_pulldown","chinup"]},
+ {"id":"lat_pulldown","name":"Jalón al pecho","role":"TV","free":true,"defaults":{"sets":3,"reps":[8,12],"rir":2},"altIds":["pullup_w","chinup"]},
+ {"id":"chinup","name":"Dominadas supinas","role":"TV","free":true,"defaults":{"sets":3,"reps":[6,10]},"altIds":["pullup_w","lat_pulldown"]},
+
+ {"id":"face_pull","name":"Face pulls","role":"H","free":true,"defaults":{"sets":3,"reps":[15,20]},"altIds":["rear_delt_fly","band_pull_apart"]},
+ {"id":"rear_delt_fly","name":"Pájaros en polea o máquina","role":"H","free":true,"defaults":{"sets":3,"reps":[12,20]},"altIds":["face_pull","band_pull_apart"]},
+ {"id":"band_pull_apart","name":"Aperturas con banda","role":"H","free":true,"defaults":{"sets":3,"reps":[15,25]},"altIds":["face_pull","rear_delt_fly"]},
+
+ {"id":"lateral_raise","name":"Elevaciones laterales","role":"L","free":true,"defaults":{"sets":3,"reps":[12,20],"rir":1},"altIds":["cable_lateral","lean_lateral"]},
+ {"id":"cable_lateral","name":"Elevación lateral en polea","role":"L","free":true,"defaults":{"sets":3,"reps":[12,20],"rir":1},"altIds":["lateral_raise","lean_lateral"]},
+ {"id":"lean_lateral","name":"Elevación lateral inclinada","role":"L","free":true,"defaults":{"sets":3,"reps":[12,20],"rir":1},"altIds":["lateral_raise","cable_lateral"]},
+
+ {"id":"curl_bb","name":"Curl con barra","role":"A","free":true,"defaults":{"sets":3,"reps":[8,12],"rir":2},"altIds":["curl_ez","curl_hammer","curl_incline"]},
+ {"id":"curl_hammer","name":"Curl martillo con mancuernas","role":"A","free":true,"defaults":{"sets":3,"reps":[10,12],"rir":2},"altIds":["curl_incline","curl_bb"]},
+ {"id":"curl_ez","name":"Curl con barra EZ","role":"A","free":true,"defaults":{"sets":3,"reps":[8,12],"rir":2},"altIds":["curl_bb","curl_hammer"]},
+ {"id":"curl_incline","name":"Curl inclinado","role":"A","free":true,"defaults":{"sets":3,"reps":[10,12],"rir":2},"altIds":["curl_hammer","curl_ez"]},
+ {"id":"tri_pushdown","name":"Extensión de tríceps en polea","role":"A","free":true,"defaults":{"sets":3,"reps":[10,15],"rir":2},"altIds":["tri_overhead","pec_deck"]},
+ {"id":"tri_overhead","name":"Extensión de tríceps tras la nuca con mancuernas","role":"A","free":true,"defaults":{"sets":3,"reps":[10,15],"rir":2},"altIds":["tri_pushdown","curl_ez"]},
+ {"id":"shrug","name":"Encogimientos","role":"A","free":true,"defaults":{"sets":3,"reps":[10,15],"rir":2},"altIds":["pec_deck","curl_ez"]},
+ {"id":"pec_deck","name":"Pec deck","role":"A","free":true,"defaults":{"sets":3,"reps":[12,15],"rir":2},"altIds":["tri_pushdown","shrug"]}
+]

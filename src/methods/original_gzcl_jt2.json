@@ -1,0 +1,28 @@
+{
+ "id":"original_gzcl_jt2","variant":"original","adaptedTo":"gzcl",
+ "name":"GZCL Jacked & Tan 2.0 (original de Lefever)","cycleWeeks":12,
+ "testWeek":{"enabled":false},"dropBase":"rm",
+ "rules":["rm_first_set","rm_test_weeks","tm_raise_prompt","double_progression"],
+ "rest":{"t1":[180,300],"t2":[120,180],"t3":[30,90]},
+ "weeks":[
+  {"w":1,"t1":["1x10rm@0.75","2x6@0.65","1x6+@0.65"],"t2a":"4x10@0.50","t2b":["1x15rm@0.60","3x10+@same"],"t3":["1x20rm@0.50","3x10+@same"]},
+  {"w":2,"t1":["1x8rm@0.80","2x6@0.70","1x6+@0.70"],"t2a":"4x8@0.60","t2b":["1x12rm@0.68","3x8+@same"],"t3":["1x18rm@0.50","3x10+@same"]},
+  {"w":3,"t1":["1x6rm@0.85","2x4@0.75","1x4+@0.75"],"t2a":"4x6@0.70","t2b":["1x10rm@0.73","3x6+@same"],"t3":["1x16rm@0.55","3x8+@same"]},
+  {"w":4,"t1":["1x4rm@0.90","2x4@0.75","1x4+@0.75"],"t2a":"5x4@0.70","t2b":["1x8rm@0.73","3x5+@same"],"t3":["1x14rm@0.65","3x8+@same"]},
+  {"w":5,"t1":["1x2rm@0.95","3x2@0.80","1x2+@0.80"],"t2a":"7x2@0.80","t2b":["1x6rm@0.83","3x3+@same"],"t3":["1x12rm@0.70","3x7+@same"]},
+  {"w":6,"label":"Test","t1":["1x1rm@1.00"],"t2a":null,"t2b":null,"t3":["1x10rm@0.75","3x5+@same"]},
+  {"w":7,"t1":["1x6rm@0.85","4x3@0.85of1st","1x3+@0.85of1st"],"t2a":"6x5@0.70","t2b":["1x12rm@0.68","3x8+@same"],"t3":null},
+  {"w":8,"t1":["1x4rm@0.90","4x2@0.85of1st","1x2+@0.85of1st"],"t2a":"5x5@0.75","t2b":["1x10rm@0.73","3x6+@same"],"t3":["1x18rm@0.50","3x10+@same"]},
+  {"w":9,"t1":["1x2rm@0.95","4x1@0.85of1st","1x1+@0.85of1st"],"t2a":"5x4@0.80","t2b":["1x8rm@0.78","3x4+@same"],"t3":["1x16rm@0.55","3x8+@same"]},
+  {"w":10,"t1":["1x5rm@0.85","2x2@0.90of1st","1x2+@0.90of1st"],"t2a":"6x3@0.825","t2b":["1x6rm@0.83","3x3+@same"],"t3":["1x14rm@0.65","3x8+@same"]},
+  {"w":11,"t1":["1x3rm@0.92","2x1@0.90of1st","1x1+@0.90of1st"],"t2a":null,"t2b":null,"t3":null,"gaps":["t2a","t2b","t3"]},
+  {"w":12,"label":"Test","t1":["1x1rm@1.00"],"t2a":null,"t2b":null,"t3":null,"gaps":["t2a","t2b","t3"]}
+ ],
+ "days":[
+  {"day":"mon","slots":["main:squat","tier:t2a:deficit_deadlift","tier:t2b:incline_row","tier:t3:tri_pushdown","tier:t3:row_bb","tier:t3:curl_hammer"]},
+  {"day":"tue","slots":["main:bench","tier:t2a:close_grip_bench","tier:t2b:shoulder_press","tier:t3:shrug","tier:t3:pec_deck","tier:t3:face_pull"]},
+  {"day":"thu","slots":["main:deadlift","tier:t2a:front_squat","tier:t2b:lat_pulldown","tier:t3:leg_extension","tier:t3:one_arm_row","tier:t3:curl_ez"]},
+  {"day":"fri","slots":["main:press","tier:t2a:incline_bench","tier:t2b:push_press","tier:t3:tri_pushdown","tier:t3:shrug","tier:t3:curl_incline"]}
+ ],
+ "diffs":["cycle_12w_vs_5w","rm_first_set_vs_fixed_tm","one_main_lift_per_day","no_cardio","tm_weekly_vs_cycle"]
+}

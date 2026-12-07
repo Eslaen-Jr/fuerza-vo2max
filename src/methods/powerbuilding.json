@@ -1,0 +1,20 @@
+{
+ "id":"powerbuilding","variant":"adapted","name":"Powerbuilding top set y back-off","cycleWeeks":5,
+ "testWeek":{"enabled":true,"everyCycles":3},
+ "rules":["tm_from_amrap","pb_amrap_floor","pb_top_rir","factor_calibration","double_progression","tm_from_test"],
+ "weeks":[
+  {"w":1,"label":"Hipertrofia-fuerza","main":{"all":["1x6@0.89rir2","3x6@0.80"]},"tiers":{"v":["3x8@0.85"]}},
+  {"w":2,"label":"Hipertrofia-fuerza","main":{"all":["1x5@0.93rir2","3x5@0.84"]},"tiers":{"v":["3x8@0.85"]}},
+  {"w":3,"label":"Fuerza","main":{"all":["1x4@0.96rir1","3x4@0.86"]},"tiers":{"v":["3x8@0.85"]}},
+  {"w":4,"label":"Rep-out","main":{"all":["1x3+@1.00","2x5@0.85"]},"tiers":{"v":["3x8@0.85"]}},
+  {"w":5,"label":"Descarga","main":{"all":["3x5@0.65"]},"tiers":{"v":["2x8@0.62"]},"halveAccessories":true}
+ ],
+ "days":[
+  {"day":"mon","slots":["main:squat","tier:rdl:v","acc:hack_squat:3x8-12@rir1","acc:leg_ext:3x12-15@rir0","acc:calf:4x10-15","acc:dragon_flag:3x8-12"]},
+  {"day":"tue","slots":["main:bench","tier:press:v","acc:row_bb:4x8@rir2","acc:pullup_w:3x6-10","acc:lateral_raise:3x12-20@rir1","acc:curl_bb:3x8-12","acc:tri_pushdown:3x10-15","cardio:zone2"]},
+  {"day":"wed","slots":["cardio:vo2_4x4"]},
+  {"day":"thu","slots":["main:deadlift","tier:front_squat:v","acc:hip_thrust:3x8-12","acc:leg_curl:3x10-12@rir0","acc:cable_crunch:3x12-15"]},
+  {"day":"fri","slots":["main:press","tier:incline:v","acc:row_tbar:4x8-10@rir2","acc:lateral_raise:4x12-20@rir1","acc:face_pull:3x15-20","acc:curl_hammer:3x10-12","acc:tri_overhead:3x10-12","cardio:zone2"]},
+  {"day":"sat","slots":["cardio:vo2_4x4"]}
+ ]
+}
